@@ -1,0 +1,9 @@
+{
+    "leap_model_path": "TEST 24",
+    "base_scenario": "Business as Usual",
+    "target_scenarios": ["Business as Usual"],
+    "base_year": 2023,
+    "first_sim_year": 2024,
+    "end_year": 2060,
+    "output_dir": "./results"
+}

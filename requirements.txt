@@ -1,0 +1,4 @@
+numpy>=1.21
+pandas>=1.2
+matplotlib>=3.4
+pywin32>=301; sys_platform == "win32"

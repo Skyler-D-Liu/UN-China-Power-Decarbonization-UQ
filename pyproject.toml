@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "power-decarb-uq"
+version = "1.0.0"
+description = "Uncertainty quantification and Sobol sensitivity analysis of China's power-sector decarbonization with LEAP-NEMO"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.21",
+    "pandas>=1.2",
+    "matplotlib>=3.4",
+    "pywin32>=301; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+power-decarb-uq = "power_decarb_uq.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,21 @@
+Parameter,QoI,Year,Scenario,Sobol_S1,Sobol_S1_Raw,Sobol_S1_Normalized,Sobol_S1_Sum_Raw,Sobol_S1_Normalization_Applied,Sobol_ST
+centralized_solar_cf,Total CO2 Emissions,2050,Business as Usual,0.02282330918300372,0.02889674385371881,0.02282330918300372,1.2661066641132792,True,0.010919859675958692
+distributed_solar_cf,Total CO2 Emissions,2050,Business as Usual,0.0,0.0,0.0,1.2661066641132792,True,0.03817115338585249
+onshore_wind_centralized_cf,Total CO2 Emissions,2050,Business as Usual,0.12313319888027657,0.15589976367590394,0.12313319888027657,1.2661066641132792,True,0.23786777416555102
+onshore_wind_distributed_cf,Total CO2 Emissions,2050,Business as Usual,0.03638953750613865,0.04607303594052227,0.03638953750613865,1.2661066641132792,True,0.030271546929020635
+offshore_wind_cf,Total CO2 Emissions,2050,Business as Usual,0.0005619616465276871,0.0007115033856447757,0.0005619616465276871,1.2661066641132792,True,0.00113681836098489
+hydro_cf,Total CO2 Emissions,2050,Business as Usual,0.009451894909798527,0.011967107133794298,0.009451894909798527,1.2661066641132792,True,0.018302209184194014
+nuclear_cf,Total CO2 Emissions,2050,Business as Usual,5.843462109542095e-06,7.3984463183846875e-06,5.843462109542095e-06,1.2661066641132792,True,6.565005216167661e-05
+coal_capacity_mult,Total CO2 Emissions,2050,Business as Usual,0.0,0.0,0.0,1.2661066641132792,True,0.0046215043429669025
+bess_capacity_mult,Total CO2 Emissions,2050,Business as Usual,0.0,0.0,0.0,1.2661066641132792,True,0.0
+solar_capacity_mult,Total CO2 Emissions,2050,Business as Usual,0.060883040898892696,0.07708442381356938,0.060883040898892696,1.2661066641132792,True,0.11831631355255408
+solar_capex_mult,Total CO2 Emissions,2050,Business as Usual,0.0,0.0,0.0,1.2661066641132792,True,0.0
+wind_capex_mult,Total CO2 Emissions,2050,Business as Usual,0.0,0.0,0.0,1.2661066641132792,True,0.0
+bess_capex_mult,Total CO2 Emissions,2050,Business as Usual,0.0,0.0,0.0,1.2661066641132792,True,0.0
+nuclear_capex_mult,Total CO2 Emissions,2050,Business as Usual,0.0,0.0,0.0,1.2661066641132792,True,0.0
+offshore_wind_capex_mult,Total CO2 Emissions,2050,Business as Usual,0.0,0.0,0.0,1.2661066641132792,True,0.0
+interest_rate,Total CO2 Emissions,2050,Business as Usual,0.0,0.0,0.0,1.2661066641132792,True,0.0
+gdp_mult,Total CO2 Emissions,2050,Business as Usual,0.7467512135132526,0.9454666878638074,0.7467512135132526,1.2661066641132792,True,0.9908578097671896
+population_mult,Total CO2 Emissions,2050,Business as Usual,0.0,0.0,0.0,1.2661066641132792,True,0.002574600197617559
+urbanization_rate,Total CO2 Emissions,2050,Business as Usual,0.0,0.0,0.0,1.2661066641132792,True,0.0018746553785482201
+ng_capacity_mult,Total CO2 Emissions,2050,Business as Usual,0.0,0.0,0.0,1.2661066641132792,True,0.0

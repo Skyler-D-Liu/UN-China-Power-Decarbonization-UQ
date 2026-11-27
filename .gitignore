@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Environments
+venv/
+.venv/
+env/
+
+# Run artefacts (archived results live in results/)
+outputs/
+logs/
+*.log
+checkpoint.pkl
+mc_cache.pkl
+
+# LEAP model files (see models/README.md)
+models/*.leap
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
